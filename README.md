@@ -42,7 +42,7 @@ v1 has four parts. that's it.
 - **dataset:** we check the clips and build one clean, consistent dataset.
 - **release:** we publish the dataset under CC BY 4.0.
 
-recording opens **december 1, 2026**. see the [roadmap](ROADMAP.md).
+recording is **open**. see the [roadmap](ROADMAP.md).
 
 ## our rules
 

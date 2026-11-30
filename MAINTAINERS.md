@@ -2,11 +2,11 @@
 
 Notes for people running the OpenSanta Project repo and site. For the project overview, see [README.md](README.md).
 
-## Current status: Formation
+## Current status: Recording
 
-We are establishing the project, its ideals, the consent process, and this public home. Voice submissions are **not open**. The project email is support@opensanta.org. The sign-up form and upload form still need to be created.
+We are establishing the project, its ideals, the consent process, and this public home. Voice submissions are **open**. The project email is support@opensanta.org. The sign-up form and upload form still need to be created.
 
-The five stages are: **Formation** (now) → Recording → Dataset → Training → Release.
+The five stages are: Formation → **Recording** (now) → Dataset → Training → Release.
 
 The main recording window is planned for **December 1, 2026 through January 2027**. A good v1 is aimed at late winter or spring 2027. See [ROADMAP.md](ROADMAP.md) and the [website roadmap](roadmap.html).
 

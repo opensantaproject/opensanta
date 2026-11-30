@@ -1,13 +1,13 @@
 # OpenSanta Project roadmap
 
-Public plan and timing. The technical training detail lives in [TRAINING-PLAN.md](TRAINING-PLAN.md). Status: **Formation**. Nothing has been posted, and submissions are not open.
+Public plan and timing. The technical training detail lives in [TRAINING-PLAN.md](TRAINING-PLAN.md). Status: **Recording**. Submissions are open.
 
 The website progress bar is driven by [`status.json`](status.json). See the README for how to update it.
 
 ## Stages
 
-1. **Formation** (current) — Establish the project, its ideals, consent process, docs, and public home. Create the project email and both forms before any public ask.
-2. **Recording** — Volunteers consent on the form and record the shared script (core set plus one pack).
+1. **Formation** — Establish the project, its ideals, consent process, docs, and public home. Create the project email and both forms before any public ask.
+2. **Recording** (current) — Volunteers consent on the form and record the shared script (core set plus one pack).
 3. **Dataset** — Review, quality-check, and publish consented recordings under CC BY 4.0.
 4. **Training** — Train a high-quality blended classic American Santa voice. Compute waits until the recordings are in.
 5. **Release** — Release the free, open Santa voice under Apache-2.0 for anyone to use, for any lawful purpose, including commercially.
