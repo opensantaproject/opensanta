@@ -4,7 +4,7 @@ Notes for people running the OpenSanta Project repo and site. For the project ov
 
 ## Current status: Recording
 
-We are establishing the project, its ideals, the consent process, and this public home. Voice submissions are **open**. The project email is support@opensanta.org. The sign-up form and upload form still need to be created.
+We are establishing the project, its ideals, the consent process, and this public home. Voice submissions are **open**. The project email is support@opensanta.org. The sign-up form and upload form are set up.
 
 The five stages are: Formation → **Recording** (now) → Dataset → Training → Release.
 

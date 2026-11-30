@@ -14,8 +14,8 @@ The website progress bar is driven by [`status.json`](status.json). See the READ
 
 ## Timeline
 
-**Now (mid-November 2026) — awareness and formation.**
-Build the public home and finish drafts. Before any public post: the project-owned email, the no-upload sign-up form, and the Google upload form need to exist, and the placeholders in the public drafts need to be replaced. A lawyer's review of the consent form and licenses is recommended before taking real submissions.
+**Mid-November 2026 — awareness and formation.**
+Built the public home, the project-owned email, the no-upload sign-up form and its automation, and the Google upload form.
 
 **December 1, 2026 through January 2027 — main recording window.**
 Recording opens December 1. Record whenever suits you; many Santa performers will have more time after the holidays. First milestone: about **1 hour of accepted audio**, with every pack covered by at least two speakers. At the minimum load (core + one pack), that is about **110–115 contributors**; fewer people can reach it if some record extra packs. That's the point the training plan gives for starting training experiments.
@@ -28,8 +28,6 @@ Keep accepting careful, consented recordings rather than rushing. v1 milestone: 
 
 ## Still open
 
-- Project email set up: support@opensanta.org.
-- Setting up the project Google account, both forms, and the private Drive archive.
-- A lawyer's review before launch, including consent and biometric-privacy questions.
+- A lawyer's review, including consent and biometric-privacy questions.
 
 Training, GPU credits, and a smaller on-device voice all wait until the recordings are in.
