@@ -68,6 +68,8 @@ See the reference performance guide in [script/README.md](script/README.md).
 The project runs quality checks on intake and will listen to your core set. If something needs fixing, or your clips
 can't be used in v1 (for example the accent rule), we'll tell you.
 
+Any clip that fails quality checks or can't be used for the project is destroyed, not stored.
+
 You don't have to run any software before you submit. Maintainers use [tools/qc_check.py](tools/qc_check.py) on intake;
 if you want to check your own files first, you can run it too.
 
