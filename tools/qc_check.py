@@ -407,7 +407,7 @@ def main(argv=None):
                 f"{cid}_consent.wav" + ("" if (folder / f"{cid}_consent.wav").exists() else " missing"))
     general.add("consent_form", "PASS" if (folder / form_name).exists() else "WARN",
                 form_name if (folder / form_name).exists()
-                else "not required; consent is recorded on the Google Form")
+                else "not required; consent is recorded on the recording page")
     core = {k for k, r in script.items() if r["pack"] == "core"}
     miss_core = sorted(core - seen_lines)
     core_in_lt = any(

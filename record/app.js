@@ -686,7 +686,7 @@
     const id = state.contributorId || "C0042";
     const today = localIsoDate();
     $("consent-spoken-text").textContent =
-      `“My name is ${spokenName}, contributor ID ${id}. Today is ${today}. ` +
+      `“My name is ${spokenName}, contributor ID ${id}. Today is ${today}. I’m 18 or older. ` +
       `I’ve read and agree to the OpenSanta consent form, version ${CONFIG.CONSENT_VERSION || "0.6"}.”`;
   }
 

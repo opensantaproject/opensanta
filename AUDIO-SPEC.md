@@ -94,7 +94,7 @@ Listen back with headphones: clipping, clicks, background noise, or wrong words 
 3. Keep your mic distance steady. For loud lines, lean back. Don't turn the gain down mid-session.
 4. Take breaks and drink water. A tired voice drifts away from the character.
 
-The upload form takes up to 10 files.
+If you're uploading files yourself, the backup upload form takes up to 10 files.
 
 ## File naming
 Skip this if you use the recording page — it names the files for you.

@@ -1,7 +1,7 @@
 # Contributor Consent and Rights Declaration
 
 **Project:** OpenSanta Project
-**Version:** 0.6 draft (project named OpenSanta Project; CC BY 4.0 dataset license; Apache-2.0 model license; signed via the Google Form checkboxes + spoken consent clip). Not yet reviewed by a lawyer.
+**Version:** 0.6 (project named OpenSanta Project; CC BY 4.0 dataset license; Apache-2.0 model license; signed via the recording page checkboxes + spoken consent clip).
 **Contact for questions or withdrawal:** support@opensanta.org
 
 ## What this project is
@@ -99,22 +99,22 @@ You choose one:
 ## 6. Your personal information
 
 We keep your contact details, a record of the boxes you checked on the form, and your spoken consent clip privately, only to verify consent and manage withdrawal requests.
-- **Where your files go:** you upload through a Google Form, and Google stores the upload in the project's **private Google
+- **Where your files go:** you send them from the recording page at opensanta.org/record/ (no sign-in). They're stored in the project's **private Google
   Drive**, which only project maintainers can access. Reviewed script clips later move to the public dataset. Your form
-  consent, consent clip, and contact details never do.
+  consent, consent clip, and contact details never do. If you instead send files through the backup upload form, Google stores that upload in the same private Drive.
 - **Where consent records are kept:** the record of the boxes you checked, your spoken consent clip, and your contact details are moved into a
   **private, access-restricted Google Drive folder** in the project's own Google account. Only the project lead can access it,
   and anyone else needs the project lead's explicit approval. It's kept separate from the upload folder and from anything public.
-- **Your Google account email:** uploading requires a Google sign-in, and the form records the email address of the account
-  you use. We treat it as private contact information, the same as the rest of your details.
+- **Your contact email:** we use the address you give on the sign-up form, and we treat it as private contact information. If you use the backup upload form, that form also records the Google account email you sign in with, and we treat that the same way.
 
 None of this private information is ever published in the dataset. Public files only show your contributor ID and, if you chose it, your credit name.
 
 ---
 
-## Required checkboxes on the Google Form
+## Required checkboxes on the recording page
 
-Checking these boxes on the upload form is your consent. There is no separate signed text file to save or send.
+Checking these boxes on the recording page is your consent. There is no separate signed text file to save or send.
+On the recording page, one combined checkbox ("I am 18 or older, and I agree to the OpenSanta consent terms (v0.6).") covers all eleven statements below.
 
 ```
 OPENSANTA PROJECT: CONTRIBUTOR CONSENT (v0.6)
@@ -148,22 +148,19 @@ Credit preference (choose one):
 
 ---
 
-## How we record consent (required: Google Form checkboxes + spoken consent clip)
+## How we record consent (required: recording page checkboxes + spoken consent clip)
 
 Every contributor completes **both** steps below. We don't accept a submission that's missing either one.
 
-### Step 1: Check the boxes on the form
-On the upload form, check the required consent and rights boxes listed above.
+### Step 1: Check the boxes on the recording page
+On the recording page, check the required consent and rights boxes listed above.
 
-### Step 2: Spoken consent clip (about 20 seconds)
+### Step 2: Spoken consent clip (a short clip)
 Before your first script line, in the same session, setup, and microphone, record this as its own file,
 `<contributorID>_consent.wav`. Read it in your **normal speaking voice, not your Santa voice:**
 
-> "My name is [NAME OR HANDLE], contributor ID [ID]. Today is [DATE].
-> This is my own voice, and I'm 18 or older.
-> I've read the OpenSanta consent form, version 0.6, and I agree to it.
-> I consent to my recordings being used for AI and text-to-speech training,
-> and to their public release, along with a voice model that may sound like me, under the project terms."
+> "My name is [NAME OR HANDLE], contributor ID [ID]. Today is [DATE]. I'm 18 or older.
+> I've read and agree to the OpenSanta consent form, version 0.6."
 
 The person reading this must be the speaker in the submitted recordings. If you're submitting someone else's
 voice under section 1's exception, **that speaker** records this clip.
