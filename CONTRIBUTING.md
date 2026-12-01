@@ -74,34 +74,7 @@ Any clip that fails quality checks or can't be used for the project is destroyed
 You don't have to run any software before you submit. Maintainers use [tools/qc_check.py](tools/qc_check.py) on intake;
 if you want to check your own files first, you can run it too.
 
-## 4. Backup: name files and upload them yourself
-Skip this if you use the recording page — it names the files and sends them for you.
-
-If you record in your own app, put your clips in one folder named after your ID:
-
-```
-C0042/
-  C0042_consent.wav        spoken consent clip (kept private)
-  C0042_P10_longtake.wav   one long take per pack (recommended): <contributorID>_<pack>_longtake.wav
-  C0042_L001.wav           or one file per script line: <contributorID>_<lineID>.wav
-  C0042_L013.wav
-  ...
-```
-
-Then send them through the **upload form** at **[FORM LINK]**. **You'll need to sign in to a Google account.** Google
-requires this for file uploads. A free account works.
-
-1. Check the required **consent and rights boxes**. This confirms your consent covers these exact files.
-2. Check that your contributor ID and pack are filled in, then upload your **spoken consent clip** plus either
-   **one long-take file** (recommended; and any core-set files you recorded separately) or your **13 script clips**
-   (12 if your pack has 9 lines). A one-line clip recorded to the audio spec is well under 10 MB; a long take is larger
-   but should still fit. The upload form takes up to 10 files.
-3. Submit. **Heads up:** the form records the email address of the Google account you're signed in with, along with your
-   upload. We use it only to contact you about your submission. Your files go to the project's **private** Google Drive,
-   which only maintainers can see.
-
-
-## 5. Script and packs
+## 4. Script and packs
 See [script/README.md](script/README.md) and [script/lines.tsv](script/lines.tsv).
 
 - **Core set** (everyone): L013, L002, L014. Listen back to L002 and L013 and match that delivery for the rest of the session, and in later sessions.
@@ -110,7 +83,7 @@ See [script/README.md](script/README.md) and [script/lines.tsv](script/lines.tsv
 
 The full script is 100 lines. You do not record all 100. If you record in your own app instead of the recording page, follow the format and file-naming rules in AUDIO-SPEC.md. The recording page already handles format and names.
 
-## 6. Audio spec (summary)
+## 5. Audio spec (summary)
 Full detail: [AUDIO-SPEC.md](AUDIO-SPEC.md).
 
 | Setting | Target | Accepted |
@@ -127,7 +100,7 @@ Full detail: [AUDIO-SPEC.md](AUDIO-SPEC.md).
 
 Quiet room, same setup every time. Soft furnishings help. Turn off fans, AC or heating if you can, nearby fridge hum, and notifications.
 
-## 7. Dataset quality checks
+## 6. Dataset quality checks
 Maintainers run quality checks on intake and listen to your core set, as described above. You don't have to run any software before you send.
 
 **What we check (automated and by ear):**
@@ -149,7 +122,7 @@ Maintainers run quality checks on intake and listen to your core set, as describ
 - Your spoken consent clip stays private in either case, and is never used for training.
 - **Any clip that fails quality checks or can't be used for the project is destroyed, not stored.**
 
-## 8. Helping with code or docs
+## 7. Helping with code or docs
 The site, recorder, and tools are in [github.com/opensantaproject/opensanta](https://github.com/opensantaproject/opensanta), under MIT. Please follow the [code of conduct](CODE_OF_CONDUCT.md). Questions: support@opensanta.org.
 
 ## Changing your mind
