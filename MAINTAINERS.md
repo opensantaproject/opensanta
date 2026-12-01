@@ -4,7 +4,7 @@ Notes for people running the OpenSanta Project repo and site. For the project ov
 
 ## Current status: Recording
 
-We are establishing the project, its ideals, the consent process, and this public home. Voice submissions are **open**. The project email is support@opensanta.org. The sign-up form and upload form are set up.
+We are establishing the project, its ideals, the consent process, and this public home. Voice submissions are **open**. The project email is support@opensanta.org. The sign-up form is live, and the recording page is the only submit path.
 
 The five stages are: Formation → **Recording** (now) → Dataset → Training → Release.
 
@@ -25,7 +25,7 @@ The bar still shows the current stage if JavaScript is off, as long as those HTM
 | File | What it is |
 |---|---|
 | [CONSENT.md](CONSENT.md) | Contributor consent and rights declaration (draft, not yet reviewed by a lawyer) |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How to record and submit, once forms exist |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to record and submit |
 | [AUDIO-SPEC.md](AUDIO-SPEC.md) | How to record (format, room, mic, phone tips) |
 | [script/README.md](script/README.md) | Recording script, packs, and performance guide |
 | [script/lines.tsv](script/lines.tsv) | The 100 script lines |
@@ -39,8 +39,6 @@ The bar still shows the current stage if JavaScript is off, as long as those HTM
 | [ROADMAP.md](ROADMAP.md) | Public stages and timeline |
 | [tools/qc_check.py](tools/qc_check.py) | Maintainer/intake quality-check script (optional self-check) |
 | [tools/cut_longtake.py](tools/cut_longtake.py) | Splits a long-take WAV into one file per line and writes a review CSV |
-
-Placeholders such as `[SIGNUP FORM LINK]`, `[FORM LINK]`, and `[PROJECT CONTACT]` stay in the drafts until those things actually exist. Do not treat them as live links.
 
 ## Website
 

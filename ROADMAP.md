@@ -6,7 +6,7 @@ The website progress bar is driven by [`status.json`](status.json). See the READ
 
 ## Stages
 
-1. **Formation** — Establish the project, its ideals, consent process, docs, and public home. Create the project email and both forms before any public ask.
+1. **Formation** — Establish the project, its ideals, consent process, docs, and public home. Create the project email and the sign-up form before any public ask.
 2. **Recording** (current) — Volunteers consent on the form and record the shared script (core set plus one pack).
 3. **Dataset** — Review, quality-check, and publish consented recordings under CC BY 4.0.
 4. **Training** — Train a high-quality blended classic American Santa voice. Compute waits until the recordings are in.
@@ -15,7 +15,7 @@ The website progress bar is driven by [`status.json`](status.json). See the READ
 ## Timeline
 
 **Mid-November 2026 — awareness and formation.**
-Built the public home, the project-owned email, the no-upload sign-up form and its automation, and the Google upload form.
+Built the public home, the project-owned email, and the no-upload sign-up form and its automation.
 
 **December 1, 2026 through January 2027 — main recording window.**
 Recording opens December 1. Record whenever suits you; many Santa performers will have more time after the holidays. First milestone: about **1 hour of accepted audio**, with every pack covered by at least two speakers. At the minimum load (core + one pack), that is about **110–115 contributors**; fewer people can reach it if some record extra packs. That's the point the training plan gives for starting training experiments.
