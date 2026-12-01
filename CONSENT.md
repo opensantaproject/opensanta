@@ -101,11 +101,11 @@ You choose one:
 We keep your contact details, a record of the boxes you checked on the form, and your spoken consent clip privately, only to verify consent and manage withdrawal requests.
 - **Where your files go:** you send them from the recording page at opensanta.org/record/ (no sign-in). They're stored in the project's **private Google
   Drive**, which only project maintainers can access. Reviewed script clips later move to the public dataset. Your form
-  consent, consent clip, and contact details never do. If you instead send files through the backup upload form, Google stores that upload in the same private Drive.
+  consent, consent clip, and contact details never do.
 - **Where consent records are kept:** the record of the boxes you checked, your spoken consent clip, and your contact details are moved into a
   **private, access-restricted Google Drive folder** in the project's own Google account. Only the project lead can access it,
   and anyone else needs the project lead's explicit approval. It's kept separate from the upload folder and from anything public.
-- **Your contact email:** we use the address you give on the sign-up form, and we treat it as private contact information. If you use the backup upload form, that form also records the Google account email you sign in with, and we treat that the same way.
+- **Your contact email:** we use the address you give on the sign-up form, and we treat it as private contact information.
 
 None of this private information is ever published in the dataset. Public files only show your contributor ID and, if you chose it, your credit name.
 
