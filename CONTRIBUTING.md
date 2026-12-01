@@ -4,7 +4,7 @@ Thanks for lending your voice! 🎅 This guide takes you from "I'd like to help"
 The finished script audio is under a minute, plus the spoken consent clip. Plan on a few minutes of recording, plus setup.
 
 **Read first:** [CONSENT.md](CONSENT.md) (what you're agreeing to) · [AUDIO-SPEC.md](AUDIO-SPEC.md) (how to record) ·
-[script/](script/) (the lines and the performance guide)
+[script/](script/) (the lines and the performance guide) · [UPLOAD-HELP.md](UPLOAD-HELP.md) (short help for the recording page)
 
 ---
 
@@ -25,7 +25,7 @@ their written consent, impersonations of real people, or AI-generated or cloned 
 First read [CONSENT.md](CONSENT.md) (what you're agreeing to). If any part of it doesn't sit right with you, don't
 contribute.
 
-Then fill in the short **sign-up form** at **[SIGNUP FORM LINK]**. It needs no Google sign-in and no files: just your
+Then fill in the short **[sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSdr9l6LzlbWEXyVFLY41m7PMK26TCnzhuJvhzjXIORMIIx97g/viewform)**. It needs no Google sign-in and no files: just your
 name or handle, a contact email, and the eligibility checkboxes. The moment you submit, you're assigned, and emailed
 within a minute or so:
 - a **contributor ID**, like `C0042`
@@ -40,7 +40,8 @@ Finished and want to do more? Ask for another pack.
 
 ## 3. Record on the recording page (no sign-in)
 Open your link at [opensanta.org/record/](https://opensanta.org/record/). There's no sign-in. Your voice stays on your
-device until you tap Send. The page includes a mic check, consent, recording, and send.
+device until you tap Send. The page includes a mic check, consent, recording, and send. Short, screen-by-screen help is
+in [UPLOAD-HELP.md](UPLOAD-HELP.md).
 
 1. **Mic check:** in a quiet room, allow the microphone and record the short test if you want. Follow
    [AUDIO-SPEC.md](AUDIO-SPEC.md): mic 15–20 cm away (phone 20–30 cm), no effects. Peaks should land around −6 to
@@ -98,6 +99,58 @@ requires this for file uploads. A free account works.
 3. Submit. **Heads up:** the form records the email address of the Google account you're signed in with, along with your
    upload. We use it only to contact you about your submission. Your files go to the project's **private** Google Drive,
    which only maintainers can see.
+
+
+## 5. Script and packs
+See [script/README.md](script/README.md) and [script/lines.tsv](script/lines.tsv).
+
+- **Core set** (everyone): L013, L002, L014. Listen back to L002 and L013 and match that delivery for the rest of the session, and in later sessions.
+- **Packs P01–P10:** 7 packs of 10 lines (P01, P02, P04, P05, P08, P09, P10) and 3 packs of 9 (P03, P06, P07). Each pack is a mix of sections.
+- **Performance:** a kind, grandfatherly, classic American Santa. Warm and unhurried. Use your own Santa voice; don't imitate a famous Santa, an actor, or another contributor.
+
+The full script is 100 lines. You do not record all 100. If you record in your own app instead of the recording page, follow the format and file-naming rules in AUDIO-SPEC.md. The recording page already handles format and names.
+
+## 6. Audio spec (summary)
+Full detail: [AUDIO-SPEC.md](AUDIO-SPEC.md).
+
+| Setting | Target | Accepted |
+|---|---|---|
+| Format | WAV (PCM), uncompressed | No MP3/AAC/M4A/OGG |
+| Sample rate | 48 kHz | 44.1 kHz (we'll resample) |
+| Bit depth | 24-bit | 16-bit (what the recording page produces) |
+| Channels | Mono | Stereo with identical channels (we'll fold down) |
+| Peaks | −6 to −3 dBFS on the loudest words or laughs | Anything below 0 dBFS, if not clipped |
+| Clipping | None. Any sample at 0 dBFS means re-record | |
+| Noise floor | About −60 dBFS or quieter | Somewhat higher may pass QC case by case |
+| Mic distance | 15–20 cm (6–8 in) for a mic | Phone: 20–30 cm (8–12 in), on a stand, not in your hand |
+| Processing | None | No EQ, compression, limiting, reverb, noise reduction, or "enhance" |
+
+Quiet room, same setup every time. Soft furnishings help. Turn off fans, AC or heating if you can, nearby fridge hum, and notifications.
+
+## 7. Dataset quality checks
+Maintainers run quality checks on intake and listen to your core set, as described above. You don't have to run any software before you send.
+
+**What we check (automated and by ear):**
+
+- **Format and sample rate.** WAV, PCM 16- or 24-bit, 48 kHz or 44.1 kHz, mono.
+- **Clipping.** Full-scale samples mean a fail: lower the gain or step back, and re-record.
+- **Level.** Peaks should land around −6 to −3 dBFS. Very loud or very quiet clips are flagged for a listen.
+- **Noise.** A noisy room can fail or be flagged. Aim for a noise floor around −60 dBFS or quieter.
+- **Silence and cut-off speech.** No speech, or a line that starts or ends mid-word, fails. We want a short bit of room silence at the start and end of each line.
+- **Wrong line.** We listen, and we may also run an automatic transcript check. Read the script exactly; re-record mistakes instead of editing them.
+- **Coverage.** We look for the spoken consent clip, the core set, and your pack (a long take can cover the pack, or the pack plus core).
+- **Duplicate or non-own voice.** We only accept your own voice (or the narrow rights exception in CONSENT.md). We may compare your consent clip with your script recordings, by listening and/or with a speaker-verification tool, to confirm they're the same person. Those results aren't published.
+
+**What happens if something doesn't pass:**
+
+- **Fail** means the clip needs a fix, usually a re-record. It is not accepted as-is.
+- **Warn** does not automatically reject the clip. A maintainer listens and decides.
+- If something needs another take, or your clips can't be used in v1 (for example the accent rule), **we'll email you**.
+- Your spoken consent clip stays private in either case, and is never used for training.
+- **Any clip that fails quality checks or can't be used for the project is destroyed, not stored.**
+
+## 8. Helping with code or docs
+The site, recorder, and tools are in [github.com/opensantaproject/opensanta](https://github.com/opensantaproject/opensanta), under MIT. Please follow the [code of conduct](CODE_OF_CONDUCT.md). Questions: support@opensanta.org.
 
 ## Changing your mind
 You can withdraw at any time. Contact **support@opensanta.org** with your contributor ID. Your recordings come out of future
