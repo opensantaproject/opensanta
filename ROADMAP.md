@@ -21,7 +21,7 @@ Built the public home, the project-owned email, and the no-upload sign-up form a
 Recording opens December 1. Record whenever suits you; many Santa performers will have more time after the holidays. First milestone: about **1 hour of accepted audio**, with every pack covered by at least two speakers. At the minimum load (core + one pack), that is about **110–115 contributors**; fewer people can reach it if some record extra packs. That's the point the training plan gives for starting training experiments.
 
 **December 15–24, 2026 — go easy.**
-This is many Santa performers' busiest week. Recording stays open, but we won't promote or chase people that week. A quiet listing of the sign-up link is enough, once it exists.
+This is many Santa performers' busiest week. Recording stays open, but we won't promote or chase people that week. A quiet listing of the sign-up link is enough.
 
 **Late winter into spring 2027 — toward a good v1.**
 Keep accepting careful, consented recordings rather than rushing. v1 milestone: about **2–4 hours of accepted audio, from about 25–50 people**. A smaller on-device voice can come later.
