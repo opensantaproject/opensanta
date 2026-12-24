@@ -23,8 +23,4 @@ Recording is open through 2027. Record whenever suits you. First milestone: abou
 **By December 2027 — goal: ready for Christmas 2027.**
 Keep accepting careful, consented recordings rather than rushing, aiming to have the free Santa voice ready for Christmas 2027. v1 milestone: about **2–4 hours of accepted audio, from about 25–50 people**. A smaller on-device voice can come later.
 
-## Still open
-
-- A lawyer's review, including consent and biometric-privacy questions.
-
 Training, GPU credits, and a smaller on-device voice all wait until the recordings are in.
