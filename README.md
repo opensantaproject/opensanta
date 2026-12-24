@@ -36,7 +36,7 @@ we know this matters, so here it is plainly.
 
 ## status
 
-**recording is open.** the main recording window is 1 December 2026 through January 2027. the [roadmap](ROADMAP.md) aims for a good v1 in late winter or spring 2027. the site is [opensanta.org](https://opensanta.org).
+**recording is open.** the goal is a free santa voice ready for christmas 2027 (by december 2027), per the [roadmap](ROADMAP.md). the site is [opensanta.org](https://opensanta.org).
 
 ## what v1 covers
 

@@ -17,14 +17,11 @@ The website progress bar is driven by [`status.json`](status.json). See the READ
 **Mid-November 2026 — awareness and formation.**
 Built the public home, the project-owned email, and the no-upload sign-up form and its automation.
 
-**December 1, 2026 through January 2027 — main recording window.**
-Recording opens December 1. Record whenever suits you; many Santa performers will have more time after the holidays. First milestone: about **1 hour of accepted audio**, with every pack covered by at least two speakers. At the minimum load (core + one pack), that is about **110–115 contributors**; fewer people can reach it if some record extra packs. That's the point the training plan gives for starting training experiments.
+**2026–2027 — recording open.**
+Recording is open through 2027. Record whenever suits you. First milestone: about **1 hour of accepted audio**, with every pack covered by at least two speakers. At the minimum load (core + one pack), that is about **110–115 contributors**; fewer people can reach it if some record extra packs. That's the point the training plan gives for starting training experiments.
 
-**December 15–24, 2026 — go easy.**
-This is many Santa performers' busiest week. Recording stays open, but we won't promote or chase people that week. A quiet listing of the sign-up link is enough.
-
-**Late winter into spring 2027 — toward a good v1.**
-Keep accepting careful, consented recordings rather than rushing. v1 milestone: about **2–4 hours of accepted audio, from about 25–50 people**. A smaller on-device voice can come later.
+**By December 2027 — goal: ready for Christmas 2027.**
+Keep accepting careful, consented recordings rather than rushing, aiming to have the free Santa voice ready for Christmas 2027. v1 milestone: about **2–4 hours of accepted audio, from about 25–50 people**. A smaller on-device voice can come later.
 
 ## Still open
 
